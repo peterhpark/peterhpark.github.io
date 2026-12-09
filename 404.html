@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Peter Park</title>
+  <meta name="description" content="Peter Park's website is under construction.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #fafaf8;
+      --fg: #1c1c1a;
+      --muted: #6b6b66;
+      --line: #d9d9d3;
+      --accent: #0a66c2;
+      --accent-fg: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141413;
+        --fg: #ecece8;
+        --muted: #9a9a93;
+        --line: #33332f;
+        --accent: #70b5f9;
+        --accent-fg: #10100f;
+      }
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      display: grid;
+      place-items: center;
+      padding: 2rem;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+    main { max-width: 32rem; text-align: center; }
+    .tag {
+      display: inline-block;
+      margin: 0 0 1.5rem;
+      padding: 0.3rem 0.8rem;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      color: var(--muted);
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 0 0 0.75rem;
+      font-size: clamp(2rem, 7vw, 3rem);
+      font-weight: 650;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+    }
+    p { margin: 0 0 2rem; color: var(--muted); font-size: 1.05rem; }
+    a.button {
+      display: inline-block;
+      padding: 0.7rem 1.4rem;
+      border-radius: 8px;
+      background: var(--accent);
+      color: var(--accent-fg);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    a.button:hover { filter: brightness(1.1); }
+    a.button:focus-visible { outline: 3px solid var(--fg); outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="tag">Under construction</div>
+    <h1>Peter Park</h1>
+    <p>This site is being rebuilt. In the meantime, you can find me on LinkedIn.</p>
+    <a class="button" href="https://www.linkedin.com/in/peterpark828/" rel="me noopener">Connect on LinkedIn</a>
+  </main>
+</body>
+</html>
